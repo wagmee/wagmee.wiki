@@ -1,8 +1,7 @@
 ### Infobox musical artist
 name             = ## Wagmee
 background       = solo_singer
-![Wagmee](http://speedydeletion.wikia.com/wiki/Wagmee)
-
+![wagmee](https://github.com/wagmee/wagmee/blob/92c010df6133e4fe5f21983e7c68fe833ce80928/wagmee%20samaj.jpg)
 caption          = Wagmee 
 birth_name       = Dasitha Wagmee
 birth_date       = {{birth date and age|2001|11|30}}
